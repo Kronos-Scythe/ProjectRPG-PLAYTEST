@@ -1,15 +1,15 @@
-# Gravewake playtest launcher. Keeps the playtest build up to date and starts it.
+# Cataclyst playtest launcher. Keeps the playtest build up to date and starts it.
 #
 #   Launcher.ps1                      check for an update (asks first), then play
 #   Launcher.ps1 -Yes                 update without asking
 #   Launcher.ps1 -Source DIR          take the manifest and zip from a local folder (testing)
 #   Launcher.ps1 -NoLaunch            update only, do not start the game
 #
-# Installs to %LOCALAPPDATA%\Gravewake\versions\<version>\. The saves are not in there: the game keeps
+# Installs to %LOCALAPPDATA%\Cataclyst\versions\<version>\. The saves are not in there: the game keeps
 # them in the user profile, so updating or removing a version never touches them.
 param(
 	[string]$Source = "",
-	[string]$Install = "$env:LOCALAPPDATA\Gravewake",
+	[string]$Install = "$env:LOCALAPPDATA\Cataclyst",
 	[switch]$Yes,
 	[switch]$NoLaunch
 )
@@ -23,7 +23,7 @@ function Get-Latest {
 		return @{ Manifest = $manifest; ZipFrom = (Join-Path $Source $manifest.zip) }
 	}
 	if ($config.builds_repo -eq "") { throw "No builds repo is set in config.json yet. Run with -Source DIR for now." }
-	$release = Invoke-RestMethod -Uri ("https://api.github.com/repos/{0}/releases/latest" -f $config.builds_repo) -Headers @{ "User-Agent" = "Gravewake-launcher" }
+	$release = Invoke-RestMethod -Uri ("https://api.github.com/repos/{0}/releases/latest" -f $config.builds_repo) -Headers @{ "User-Agent" = "Cataclyst-launcher" }
 	$asset = $release.assets | Where-Object { $_.name -eq "manifest.json" }
 	if (-not $asset) { throw "The latest release has no manifest.json." }
 	$manifest = Invoke-RestMethod -Uri $asset.browser_download_url
@@ -49,9 +49,9 @@ try {
 }
 
 if (-not $offline -and $latest.Manifest.version -ne $installed) {
-	$ask = if ($installed -eq "") { "Install Gravewake $($latest.Manifest.version)?" } else { "Update Gravewake $installed to $($latest.Manifest.version)?" }
+	$ask = if ($installed -eq "") { "Install Cataclyst $($latest.Manifest.version)?" } else { "Update Cataclyst $installed to $($latest.Manifest.version)?" }
 	if ($Yes -or (Read-Host "$ask [Y/n]") -in @("", "y", "Y", "yes")) {
-		$work = Join-Path $env:TEMP ("gravewake-" + [guid]::NewGuid())
+		$work = Join-Path $env:TEMP ("cataclyst-" + [guid]::NewGuid())
 		New-Item -ItemType Directory -Path $work | Out-Null
 		$zipPath = Join-Path $work $latest.Manifest.zip
 		if ($latest.ZipFrom -match "^https?://") { Invoke-WebRequest -Uri $latest.ZipFrom -OutFile $zipPath -UseBasicParsing }
@@ -72,11 +72,11 @@ if (-not $offline -and $latest.Manifest.version -ne $installed) {
 		$kept = @(Get-ChildItem (Join-Path $Install "versions") -Directory | Sort-Object LastWriteTime -Descending | Select-Object -First 2 | ForEach-Object { $_.Name })
 		Get-ChildItem (Join-Path $Install "versions") -Directory | Where-Object { $kept -notcontains $_.Name } | Remove-Item -Recurse -Force
 		$installed = $version
-		Write-Host "Installed Gravewake $version."
+		Write-Host "Installed Cataclyst $version."
 	}
 }
 
-if ($installed -eq "") { throw "Gravewake is not installed and could not be fetched." }
-$exe = Join-Path $Install ("versions\" + $installed + "\Gravewake.exe")
+if ($installed -eq "") { throw "Cataclyst is not installed and could not be fetched." }
+$exe = Join-Path $Install ("versions\" + $installed + "\Cataclyst.exe")
 if (-not (Test-Path $exe)) { throw "Missing $exe. Delete $Install\current.txt and run the launcher again." }
 if (-not $NoLaunch) { Start-Process -FilePath $exe }
