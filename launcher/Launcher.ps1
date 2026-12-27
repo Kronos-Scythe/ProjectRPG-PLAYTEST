@@ -25,7 +25,7 @@ function Get-Latest {
 	}
 	if ($config.builds_repo -eq "") { throw "No builds repo is set in config.json yet. Run with -Source DIR for now." }
 	# the release published last, test builds (prereleases) included; GitHub's own order can put an older one first
-	$release = (Invoke-RestMethod -Uri ("https://api.github.com/repos/{0}/releases?per_page=10" -f $config.builds_repo) -Headers @{ "User-Agent" = "Cataclyst-launcher" }) | Sort-Object published_at -Descending | Select-Object -First 1
+	$release = (Invoke-RestMethod -Uri ("https://api.github.com/repos/{0}/releases?per_page=100" -f $config.builds_repo) -Headers @{ "User-Agent" = "Cataclyst-launcher" }) | Sort-Object published_at -Descending | Select-Object -First 1
 	if (-not $release) { throw "The builds repo has no release yet." }
 	$asset = $release.assets | Where-Object { $_.name -eq "manifest.json" }
 	if (-not $asset) { throw "The latest release has no manifest.json." }
