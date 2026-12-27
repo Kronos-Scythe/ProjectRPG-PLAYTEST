@@ -2,9 +2,9 @@
 
 **[Download the launcher](https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/raw/main/CataclystLauncher.exe)**
 
-1. Put `CataclystLauncher.exe` in a folder of its own and run it. It needs Windows 10 or 11.
-2. Press **Download**, then **Play**. The game goes into a `Cataclyst` folder next to the launcher.
-3. Start the game with the launcher each time: it tells you when there is a new build.
+1. Put `CataclystLauncher.exe` in a folder of its own and open it. It needs Windows 10 or 11.
+2. That is all: it downloads the game into a `Cataclyst` folder next to it and starts it.
+3. Start the game with the launcher each time. It gets new builds, and new versions of itself, on its own.
 
 Windows may say it protected your PC, because the launcher is not signed. Choose **More info**, then **Run anyway**.
 
