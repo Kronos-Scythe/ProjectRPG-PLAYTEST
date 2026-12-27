@@ -14,6 +14,7 @@ param(
 	[switch]$NoLaunch
 )
 $ErrorActionPreference = "Stop"
+$ProgressPreference = "SilentlyContinue"  # its progress bar makes the download take many minutes
 $config = Get-Content -Raw -Path (Join-Path $PSScriptRoot "config.json") | ConvertFrom-Json
 
 function Get-Latest {
