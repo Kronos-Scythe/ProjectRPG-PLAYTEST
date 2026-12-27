@@ -1,14 +1,19 @@
 # Cataclyst playtest builds
 
-Downloads for the playtest launcher. Each release is a Windows build of the game.
-The source is not in this repository.
+**[Download the launcher](https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/raw/main/CataclystLauncher.exe)**
+
+1. Put `CataclystLauncher.exe` in a folder of its own and run it. It needs Windows 10 or 11.
+2. Press **Download**, then **Play**. The game goes into a `Cataclyst` folder next to the launcher.
+3. Start the game with the launcher each time: it tells you when there is a new build.
+
+Windows may say it protected your PC, because the launcher is not signed. Choose **More info**, then **Run anyway**.
+
+Your saves are in your Windows user profile, so updating does not touch them.
 
 Test builds are marked as prereleases and may include items nobody has approved yet.
+The source is not in this repository.
 
-## How to play
+## Without the launcher
 
-Either way works:
-
-- **Zip download:** open the Releases page, download the newest zip, extract it and run the game.
-- **Launcher:** run `launcher\Launcher.bat`. It checks for a newer build, asks before updating, and then starts the game.
-  It keeps the two most recent versions under `%LOCALAPPDATA%\Cataclyst`. Your saves are in your user profile, so updating does not touch them.
+Download the newest zip from the [Releases page](https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases), extract it
+and run `Cataclyst.exe`. The `launcher` folder holds a script version of the launcher.
