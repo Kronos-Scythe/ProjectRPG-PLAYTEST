@@ -23,7 +23,9 @@ function Get-Latest {
 		return @{ Manifest = $manifest; ZipFrom = (Join-Path $Source $manifest.zip) }
 	}
 	if ($config.builds_repo -eq "") { throw "No builds repo is set in config.json yet. Run with -Source DIR for now." }
-	$release = Invoke-RestMethod -Uri ("https://api.github.com/repos/{0}/releases/latest" -f $config.builds_repo) -Headers @{ "User-Agent" = "Cataclyst-launcher" }
+	# the newest release, test builds (prereleases) included; /releases/latest skips prereleases
+	$release = @(Invoke-RestMethod -Uri ("https://api.github.com/repos/{0}/releases?per_page=1" -f $config.builds_repo) -Headers @{ "User-Agent" = "Cataclyst-launcher" })[0]
+	if (-not $release) { throw "The builds repo has no release yet." }
 	$asset = $release.assets | Where-Object { $_.name -eq "manifest.json" }
 	if (-not $asset) { throw "The latest release has no manifest.json." }
 	$manifest = Invoke-RestMethod -Uri $asset.browser_download_url
