@@ -1,8 +1,25 @@
 {
- "version": "0.1.0-test.f79643b",
- "zip": "Cataclyst-0.1.0-test.f79643b.zip",
- "sha256": "ec62dd8645bfce6f567078b35f1ab002e39f94822ef8233b4a3afdca90faa67b",
+ "version": "0.1.0-test.64de1e9",
+ "zip": "Cataclyst-0.1.0-test.64de1e9.zip",
+ "sha256": "7e0a3bf2b5eb8ed8231a874a3721cbf43b58f22dc992e215d90f0cbce800e015",
  "notes": [
+  {
+   "title": "The Hungering Tear, reworked",
+   "lines": [
+    "A tear always ends now: at most 60 seconds, or its fourth spill at 150 kills. Starving Maw stops at 90 seconds.",
+    "Run through a tear to open it. When it closes, its loot is poured out in a circle round it.",
+    "More rare monsters climb out, a little slower than before, and the spills come sooner: 15, 50, 100 and 150 kills.",
+    "A map can hold several tears: new tree nodes and two new Lodestar lines add more.",
+    "The Omen tree is empty again, once: every point you had is free to spend. The Tear's page has new nodes.",
+    "Two new Tear Crowns: The Offering, which takes a rare from your bag and may give it back better, and Hold or Close,",
+    "Open Wound, The Long Meal, World Wound and Twin Wound are gone.",
+    "Three new orbs drop only in tears: the Swap Orb turns one affix into another, the Transfer Orb moves an affix from",
+    "Items from The Offering come back Swollen.",
+    "Tears have monsters of their own: Rift Crawlers leap to where you are going, Gorgers spring at you and burst when",
+    "Sometimes The Mouth Behind tears its way out: the ring becomes a wall, and it learns how you fight. Beat it within",
+    "Two new Crowns: The Reaching Hand (guard the hoard at each spill) and The Other Side (one more fight behind the rift,"
+   ]
+  },
   {
    "title": "The body of Incarnation",
    "lines": [
@@ -56,20 +73,9 @@
     "Points to spend stand out at the top of the skill trees.",
     "Any class can find any item now, to keep, stash or give to a friend. Uniques you can wear yourself come up three times as often as the others."
    ]
-  },
-  {
-   "title": "New bosses, map endings and attack effects",
-   "lines": [
-    "Four new bosses: the Hanging Oak, the Last Sexton, the Grave Chandler and the Lantern Heron, each with a move of its own. The Map Web names the boss of each map, and the Helzone has new guardians.",
-    "Spells and currency have plain names now: Lightning Arrow, Blade Vortex, Black Hole, Orb of Magic and so on. Nothing else about them changed.",
-    "Beams, slams, meteors, charges and monster shots have new effects. A warning now marks exactly the ground that hurts, so the Warden's charge lane is wider than before.",
-    "Maps end in five ways now: the lair, three keepers to kill first, a gate to hold against waves, a boss that runs to a second den, and an altar with obelisks to put out. The Map Web tells you which.",
-    "Black Hole (Invoker, was Undertow) no longer snaps monsters together: the hole drags them in over a second, faster and faster, then crushes them as it shuts.",
-    "Helzones pay everyone who fought: if you are dead or back in town when your party finishes, your reward goes to your bag or chest."
-   ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.f79643b/Cataclyst-0.1.0-test.f79643b.zip",
- "size": 54850271,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.64de1e9/Cataclyst-0.1.0-test.64de1e9.zip",
+ "size": 54903888,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
