@@ -1,8 +1,16 @@
 {
- "version": "0.1.0-test.b077259",
- "zip": "Cataclyst-0.1.0-test.b077259.zip",
- "sha256": "55c3d67aeae4f544c97ed6197c24e887b93678ecbf290deee77dc4d0aface805",
+ "version": "0.1.0-test.f7d4ae5",
+ "zip": "Cataclyst-0.1.0-test.f7d4ae5.zip",
+ "sha256": "6fed9b7e4df155516e3516a4ccf7b70678fdc3c878b249ac0ec21d3e466a2382",
  "notes": [
+  {
+   "title": "Every unique, for any build",
+   "lines": [
+    "The last uniques that were made for one skill or one class have new rules. Every unique now changes how you play whatever you play, and each has a price.",
+    "Hawk's Margin ignores part of a monster's armour, The Second Sunrise part of its resistances, and Widow's Tolling lowers its defences.",
+    "Your old copies keep their place in the new ranges."
+   ]
+  },
   {
    "title": "A bigger Incarnation",
    "lines": [
@@ -59,22 +67,9 @@
     "Knight: Ground Slam deals 29% more damage and Triple Slash 16% more.",
     "Subclass cards are larger and easier to read."
    ]
-  },
-  {
-   "title": "Loot that fits you",
-   "lines": [
-    "The loot filter now knows your class. It picks a ready setup for the hero you play, shows the gear that suits you and hides more of the rest as maps get harder.",
-    "Press Z (tap Back on a gamepad) to choose how strict it is: Everything, Relaxed, Normal or Strict. Uniques, currency and gold always show.",
-    "Hold Alt (Back on a gamepad) to see everything on the ground. A line under the map's name counts what is hidden.",
-    "In the settings you can filter for another class, for example to gear up a friend.",
-    "Minion gear: Shamans and Invokers now find minion damage, life, attack speed, critical chance, area, healing from minion damage and less damage taken by minions, on many kinds of gear. Amulets can even give one more minion.",
-    "New bases for minion builds: Muster Ring, Caller's Feathers and Packleader Mask.",
-    "The stats panel shows your minions' numbers.",
-    "Cold freezes for every class: chill a monster that is still chilled and it freezes for 1.5 seconds. Bosses never freeze."
-   ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.b077259/Cataclyst-0.1.0-test.b077259.zip",
- "size": 54928772,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.f7d4ae5/Cataclyst-0.1.0-test.f7d4ae5.zip",
+ "size": 54938404,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
