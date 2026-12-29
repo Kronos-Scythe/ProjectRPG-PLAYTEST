@@ -1,8 +1,19 @@
 {
- "version": "0.1.0-test.adadadd",
- "zip": "Cataclyst-0.1.0-test.adadadd.zip",
- "sha256": "df700259cc69ff5a18481c8460373de3517cd7e2674e4bfd6401a7414e626786",
+ "version": "0.1.0-test.08dd8d0",
+ "zip": "Cataclyst-0.1.0-test.08dd8d0.zip",
+ "sha256": "b909a68130a96a0758bb9a529869a2b6b07febad57446e35ab9c22118017d8a5",
  "notes": [
+  {
+   "title": "Clearer fights and skills",
+   "lines": [
+    "Fixed: if you fell in the same moment as the boss, its loot was lost. Now a way back to the map stays open in town while loot of yours still lies there.",
+    "The monster under your mouse gets an outline and its name.",
+    "Void Step (Invoker) goes the way you walk, like every other dash. Standing still, it takes you to the soldier nearest your mouse.",
+    "Skill trees: always-on skills say what they do first, in numbers. Skills you press show their damage, cost and cooldown.",
+    "Points to spend stand out at the top of the skill trees.",
+    "Any class can find any item now, to keep, stash or give to a friend. Uniques you can wear yourself come up three times as often as the others."
+   ]
+  },
   {
    "title": "New bosses, map endings and attack effects",
    "lines": [
@@ -42,7 +53,7 @@
    ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.adadadd/Cataclyst-0.1.0-test.adadadd.zip",
- "size": 54666181,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.08dd8d0/Cataclyst-0.1.0-test.08dd8d0.zip",
+ "size": 54668281,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
