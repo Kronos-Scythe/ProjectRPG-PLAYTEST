@@ -1,8 +1,19 @@
 {
- "version": "0.1.0-test.9d5e5f5",
- "zip": "Cataclyst-0.1.0-test.9d5e5f5.zip",
- "sha256": "b5547f6d2b1a1459dacfc074e27d537776369903600b5f338baa6040ded43e3a",
+ "version": "0.1.0-test.b242eed",
+ "zip": "Cataclyst-0.1.0-test.b242eed.zip",
+ "sha256": "256a21951663cd31d89d820ba41003473e4b9a9e0fdbb09c93a5115833247b16",
  "notes": [
+  {
+   "title": "New bosses, map endings and attack effects",
+   "lines": [
+    "Four new bosses: the Hanging Oak, the Last Sexton, the Grave Chandler and the Lantern Heron, each with a move of its own. The Map Web names the boss of each map, and the Helzone has new guardians.",
+    "Spells and currency have plain names now: Lightning Arrow, Blade Vortex, Black Hole, Orb of Magic and so on. Nothing else about them changed.",
+    "Beams, slams, meteors, charges and monster shots have new effects. A warning now marks exactly the ground that hurts, so the Warden's charge lane is wider than before.",
+    "Maps end in five ways now: the lair, three keepers to kill first, a gate to hold against waves, a boss that runs to a second den, and an altar with obelisks to put out. The Map Web tells you which.",
+    "Black Hole (Invoker, was Undertow) no longer snaps monsters together: the hole drags them in over a second, faster and faster, then crushes them as it shuts.",
+    "Helzones pay everyone who fought: if you are dead or back in town when your party finishes, your reward goes to your bag or chest."
+   ]
+  },
   {
    "title": "Lodestars, Helzones and the Map Web",
    "lines": [
@@ -31,7 +42,7 @@
    ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.9d5e5f5/Cataclyst-0.1.0-test.9d5e5f5.zip",
- "size": 54150273,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.b242eed/Cataclyst-0.1.0-test.b242eed.zip",
+ "size": 54666180,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
