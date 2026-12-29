@@ -1,8 +1,41 @@
 {
- "version": "0.1.0-test.9614c04",
- "zip": "Cataclyst-0.1.0-test.9614c04.zip",
- "sha256": "cb6757b9fddcf35eed3b4869085faae67595b29c814ff1c5aefa560bb01a36e1",
+ "version": "0.1.0-test.1311fa8",
+ "zip": "Cataclyst-0.1.0-test.1311fa8.zip",
+ "sha256": "9d2b5a6d75f81fea8a5ba4e7bbb1293c3986286a2d3c5d5d32f5eb46abd3dc64",
  "notes": [
+  {
+   "title": "Tougher monsters",
+   "lines": [
+    "Monsters last longer, above all rare ones and bosses. A rare is a short fight now, and a map boss a real one. Your hits do their full damage.",
+    "Monsters have armour and resistances, and nearly every kind has a weakness. Point at one to see them. Nothing is ever immune.",
+    "New traits for magic and rare monsters: Armoured, Fireproof, Frostproof, Stormproof, Enduring (tougher the longer you fight it) and Guardian (protects its pack, so kill it first).",
+    "New map modifiers with more loot: Armoured and Proofed.",
+    "New lines on gear for every class: ignore enemy resistances, ignore enemy armour, and hits that lower the enemy's defences."
+   ]
+  },
+  {
+   "title": "New ways to play",
+   "lines": [
+    "Seven subclasses now change how you play instead of only adding numbers: Reaper, Trailrunner, Warbrand, Inquisitor, Hollow Scholar, Hollow Regent and Red Face. Heroes who already picked one get the new rules by themselves.",
+    "35 uniques were reworked. Each has a strong effect that many builds of any class can use, with a price to match. Uniques you own change by themselves and keep how good their rolls were.",
+    "More than 700 skill nodes now fit their class: snares for the Ranger, spreading poison for the Rogue, stances and answering blows for the Knight. Your picks stay in place, but some now do something new.",
+    "Knight: Ground Slam deals 29% more damage and Triple Slash 16% more.",
+    "Subclass cards are larger and easier to read."
+   ]
+  },
+  {
+   "title": "Loot that fits you",
+   "lines": [
+    "The loot filter now knows your class. It picks a ready setup for the hero you play, shows the gear that suits you and hides more of the rest as maps get harder.",
+    "Press Z (tap Back on a gamepad) to choose how strict it is: Everything, Relaxed, Normal or Strict. Uniques, currency and gold always show.",
+    "Hold Alt (Back on a gamepad) to see everything on the ground. A line under the map's name counts what is hidden.",
+    "In the settings you can filter for another class, for example to gear up a friend.",
+    "Minion gear: Shamans and Invokers now find minion damage, life, attack speed, critical chance, area, healing from minion damage and less damage taken by minions, on many kinds of gear. Amulets can even give one more minion.",
+    "New bases for minion builds: Muster Ring, Caller's Feathers and Packleader Mask.",
+    "The stats panel shows your minions' numbers.",
+    "Cold freezes for every class: chill a monster that is still chilled and it freezes for 1.5 seconds. Bosses never freeze."
+   ]
+  },
   {
    "title": "Clearer fights and skills",
    "lines": [
@@ -39,21 +72,9 @@
     "Your summons are shown in the top left corner with their life.",
     "Fixed: the Map Web went empty when you zoomed in or dragged it."
    ]
-  },
-  {
-   "title": "The Eye, stash tabs and a new launcher",
-   "lines": [
-    "The Omen tree is new: three Omens round one Eye, 86 nodes, pacts, crowns, and one click takes a whole path.",
-    "Your Chest has five tabs for each character and five more that all your characters share.",
-    "Saves are sealed against editing. Your old saves were taken in and a copy kept.",
-    "Odo buys for less, and sells back what you sold them until you leave the game.",
-    "Obelisks always drop items.",
-    "Small \"+\" buttons tell you when skill points or Omen points wait.",
-    "The launcher has its own window, and no longer fails with \"403\"."
-   ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.9614c04/Cataclyst-0.1.0-test.9614c04.zip",
- "size": 54669801,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.1311fa8/Cataclyst-0.1.0-test.1311fa8.zip",
+ "size": 54728507,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
