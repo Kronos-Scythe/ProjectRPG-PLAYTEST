@@ -1,7 +1,7 @@
 {
- "version": "0.1.0-test.08dd8d0",
- "zip": "Cataclyst-0.1.0-test.08dd8d0.zip",
- "sha256": "b909a68130a96a0758bb9a529869a2b6b07febad57446e35ab9c22118017d8a5",
+ "version": "0.1.0-test.9614c04",
+ "zip": "Cataclyst-0.1.0-test.9614c04.zip",
+ "sha256": "cb6757b9fddcf35eed3b4869085faae67595b29c814ff1c5aefa560bb01a36e1",
  "notes": [
   {
    "title": "Clearer fights and skills",
@@ -53,7 +53,7 @@
    ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.08dd8d0/Cataclyst-0.1.0-test.08dd8d0.zip",
- "size": 54668281,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.9614c04/Cataclyst-0.1.0-test.9614c04.zip",
+ "size": 54669801,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
