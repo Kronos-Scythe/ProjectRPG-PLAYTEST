@@ -1,8 +1,18 @@
 {
- "version": "0.1.0-test.1311fa8",
- "zip": "Cataclyst-0.1.0-test.1311fa8.zip",
- "sha256": "9d2b5a6d75f81fea8a5ba4e7bbb1293c3986286a2d3c5d5d32f5eb46abd3dc64",
+ "version": "0.1.0-test.6aa7118",
+ "zip": "Cataclyst-0.1.0-test.6aa7118.zip",
+ "sha256": "4b8691e26dd385b51b849cd1e4b15bc4e9d935b0830fd173112f22cf7572c5ef",
  "notes": [
+  {
+   "title": "The body of Incarnation",
+   "lines": [
+    "Incarnation is a new tree of over 1,000 nodes in the shape of a body, shared by all classes. Each class starts at a place of its own, and there is room for many paths: 219 notables and 40 keystones, each keystone with a price.",
+    "Your old Incarnation points are returned for you to spend again.",
+    "Suggested paths for each class are there if you want a start. Search finds nodes by name or by what they do.",
+    "The pause menu has an Incarnation button.",
+    "The empty sockets on the tree still sleep."
+   ]
+  },
   {
    "title": "Tougher monsters",
    "lines": [
@@ -57,24 +67,9 @@
     "Black Hole (Invoker, was Undertow) no longer snaps monsters together: the hole drags them in over a second, faster and faster, then crushes them as it shuts.",
     "Helzones pay everyone who fought: if you are dead or back in town when your party finishes, your reward goes to your bag or chest."
    ]
-  },
-  {
-   "title": "Lodestars, Helzones and the Map Web",
-   "lines": [
-    "Click a Lodestar you placed to let it fall on one map: everything it had left goes into a single run. Or break it to free its place.",
-    "Dangers on a Lodestar now pay: more life, damage, speed or elites on monsters also mean more items or better rarity.",
-    "Last Light: a Lodestar grows stronger with each map cleared in its stain. Its last map gives double, and the boss drops more.",
-    "Constellations: Lodestars whose stains meet are joined and give more. Three of one colour, or of three colours, get a name.",
-    "New shapes from tier 6 maps on: the Trail, the Ring, and the Drop (small, but twice as strong).",
-    "A map's card adds up everything your Lodestars give it.",
-    "Helzones have an end: five waves, the last with a guardian, then your own rewards and the way back.",
-    "The Hungering Tear holds all its loot while it is open and spills it in one burst when it closes.",
-    "Your summons are shown in the top left corner with their life.",
-    "Fixed: the Map Web went empty when you zoomed in or dragged it."
-   ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.1311fa8/Cataclyst-0.1.0-test.1311fa8.zip",
- "size": 54728507,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.6aa7118/Cataclyst-0.1.0-test.6aa7118.zip",
+ "size": 54850250,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
