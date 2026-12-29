@@ -1,8 +1,37 @@
 {
- "version": "0.1.0-test.0d8a7b4",
- "zip": "Cataclyst-0.1.0-test.0d8a7b4.zip",
- "sha256": "a1705c7bb58b32c08c05ac5ae9ae3c53bdf3ff4232d567dde0b8eaa1db856423",
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.0d8a7b4/Cataclyst-0.1.0-test.0d8a7b4.zip",
- "size": 54132583,
+ "version": "0.1.0-test.9d5e5f5",
+ "zip": "Cataclyst-0.1.0-test.9d5e5f5.zip",
+ "sha256": "b5547f6d2b1a1459dacfc074e27d537776369903600b5f338baa6040ded43e3a",
+ "notes": [
+  {
+   "title": "Lodestars, Helzones and the Map Web",
+   "lines": [
+    "Click a Lodestar you placed to let it fall on one map: everything it had left goes into a single run. Or break it to free its place.",
+    "Dangers on a Lodestar now pay: more life, damage, speed or elites on monsters also mean more items or better rarity.",
+    "Last Light: a Lodestar grows stronger with each map cleared in its stain. Its last map gives double, and the boss drops more.",
+    "Constellations: Lodestars whose stains meet are joined and give more. Three of one colour, or of three colours, get a name.",
+    "New shapes from tier 6 maps on: the Trail, the Ring, and the Drop (small, but twice as strong).",
+    "A map's card adds up everything your Lodestars give it.",
+    "Helzones have an end: five waves, the last with a guardian, then your own rewards and the way back.",
+    "The Hungering Tear holds all its loot while it is open and spills it in one burst when it closes.",
+    "Your summons are shown in the top left corner with their life.",
+    "Fixed: the Map Web went empty when you zoomed in or dragged it."
+   ]
+  },
+  {
+   "title": "The Eye, stash tabs and a new launcher",
+   "lines": [
+    "The Omen tree is new: three Omens round one Eye, 86 nodes, pacts, crowns, and one click takes a whole path.",
+    "Your Chest has five tabs for each character and five more that all your characters share.",
+    "Saves are sealed against editing. Your old saves were taken in and a copy kept.",
+    "Odo buys for less, and sells back what you sold them until you leave the game.",
+    "Obelisks always drop items.",
+    "Small \"+\" buttons tell you when skill points or Omen points wait.",
+    "The launcher has its own window, and no longer fails with \"403\"."
+   ]
+  }
+ ],
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.9d5e5f5/Cataclyst-0.1.0-test.9d5e5f5.zip",
+ "size": 54150273,
  "launcher": "665298819c373b2a2e6f0b223e221dfdf189f323"
 }
