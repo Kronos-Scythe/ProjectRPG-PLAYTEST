@@ -1,8 +1,19 @@
 {
- "version": "0.1.0-test.f195c14",
- "zip": "Cataclyst-0.1.0-test.f195c14.zip",
- "sha256": "05a0816ab0bd21eca58165acc7267ca0053222a3b143e5122d2282a17ec1f703",
+ "version": "0.1.0-test.008ed39",
+ "zip": "Cataclyst-0.1.0-test.008ed39.zip",
+ "sha256": "6d96cddb91946d159a9de879b94fda5deda8d53a2347f64db66e5a38701d5824",
  "notes": [
+  {
+   "title": "A balance pass after the playtests",
+   "lines": [
+    "Knights hit much harder on bosses at high level, especially with Ground Slam. A boss that took about 19 seconds to bring down at level 20 now takes about 12.",
+    "Fire elementals' skills deal more damage, and a fire Shaman takes about 30% less time to bring down a boss at level 20.",
+    "Warbrand's ring and the Hollow Regent's champion are weaker against bosses.",
+    "Reaper and Inquisitor clear packs faster.",
+    "Give It Away also makes your own auras 40% stronger, but they hold back 25% more mana.",
+    "Triple Slash is a little stronger, and Blink Strike a little weaker."
+   ]
+  },
   {
    "title": "More ways through the Incarnation tree",
    "lines": [
@@ -51,26 +62,9 @@
     "Eight new suggested paths that use them.",
     "Every node you own stays yours, and still joined. Only the places have moved."
    ]
-  },
-  {
-   "title": "The Hungering Tear, reworked",
-   "lines": [
-    "A tear always ends now: at most 60 seconds, or its fourth spill at 300 kills. Starving Maw stops at 90 seconds.",
-    "Run through a tear to open it. When it closes, its loot is poured out in a circle round it.",
-    "More rare monsters climb out, and the hoard spills four times.",
-    "A map can hold several tears: new tree nodes and two new Lodestar lines add more.",
-    "The Omen tree is empty again, once: every point you had is free to spend. The Tear's page has new nodes.",
-    "Two new Tear Crowns: The Offering, which takes a rare from your bag and may give it back better, and Hold or Close, where you choose when the tear ends and every spill makes its monsters harder.",
-    "Open Wound, The Long Meal, World Wound and Twin Wound are gone.",
-    "Three new orbs drop only in tears: the Swap Orb turns one affix into another, the Transfer Orb moves an affix from one item to another of the same kind, and the Tier Orb raises an affix a tier. Each leaves the item Swollen, and a Swollen item takes none of them again, until a Removal or Cleansing Orb clears it.",
-    "Items from The Offering come back Swollen.",
-    "Tears have monsters of their own: Rift Crawlers leap to where you are going, Gorgers spring at you and burst when they die, leaving purple pools, Danglers lash across the ring and grab, and Rift Hulks lock a beam on you and roar you closer. Rare ones are quicker to kill in a tear than elsewhere.",
-    "Sometimes The Mouth Behind tears its way out: the ring becomes a wall, and it learns how you fight. Beat it within two minutes for a rich hoard and maybe one of its own uniques.",
-    "Two new Crowns: The Reaching Hand (guard the hoard at each spill) and The Other Side (one more fight behind the rift, for Swollen rares stronger than their level allows)."
-   ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.f195c14/Cataclyst-0.1.0-test.f195c14.zip",
- "size": 55264096,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.008ed39/Cataclyst-0.1.0-test.008ed39.zip",
+ "size": 55264166,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
