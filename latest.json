@@ -1,7 +1,7 @@
 {
- "version": "0.1.0-test.06bc29a",
- "zip": "Cataclyst-0.1.0-test.06bc29a.zip",
- "sha256": "03f5dd92f1ffb18f97e7a7a7977d83bcec0d74fb876c848ef1dd7adb507f5fbd",
+ "version": "0.1.0-test.07b48a8",
+ "zip": "Cataclyst-0.1.0-test.07b48a8.zip",
+ "sha256": "6655302390322be17fa14136463aab1e760ab08463fd32ede43e0cde876689bc",
  "notes": [
   {
    "title": "Loads of monsters in the Hungering Tear",
@@ -9,7 +9,8 @@
     "Nearly three times as many monsters climb out of a tear, often 50 or more at once. Each hits softer.",
     "The hoard spills at 25, 100, 200 and 300 kills. Each monster pays less, so a finished tear pays about what it did.",
     "The tear, everything that climbs out of it, The Mouth Behind and its uniques have their own looks: a rift that rips open, throws out its loot and is stitched shut, hands along its edge, and a boss whose blows you can see coming.",
-    "The Tier Orb has its own picture: a heart with violet crystal growing through it."
+    "The Tier Orb has its own picture: a heart with violet crystal growing through it.",
+    "The tear's monsters and The Mouth Behind walk now instead of gliding, and each one winds up and strikes in its own way."
    ]
   },
   {
@@ -68,7 +69,7 @@
    ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.06bc29a/Cataclyst-0.1.0-test.06bc29a.zip",
- "size": 55145569,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.07b48a8/Cataclyst-0.1.0-test.07b48a8.zip",
+ "size": 55243755,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
