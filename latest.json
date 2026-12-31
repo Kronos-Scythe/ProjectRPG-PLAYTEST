@@ -1,7 +1,7 @@
 {
- "version": "0.1.0-test.5121d7a",
- "zip": "Cataclyst-0.1.0-test.5121d7a.zip",
- "sha256": "78489353fbd911ff5ec561ea805c1b4518b91ddf74a43edf2fc633343c270132",
+ "version": "0.1.0-test.bb8302e",
+ "zip": "Cataclyst-0.1.0-test.bb8302e.zip",
+ "sha256": "44cb3375a264d2f2e065e08db568f526b4986ce44cf3d54add9ed00f1d7f6727",
  "notes": [
   {
    "title": "See more of the map",
@@ -14,7 +14,8 @@
   {
    "title": "A new class in testing: the Bloodbinder",
    "lines": [
-    "You can now create a Bloodbinder. It is still in testing: it wears borrowed looks, and its numbers will change.",
+    "You can now create a Bloodbinder. It is still in testing, and its numbers will change.",
+    "The Bloodbinder has its own look: a silver mask, with threads that move while it stands. Its strikes swing the scythe, and its dash is a streak instead of a spin.",
     "The Bloodbinder ties monsters together with threads of blood. A bound monster passes 25% of each hit it takes to every other bound monster, whoever in your party strikes it. Up to 8 can be bound at once.",
     "Binding a bound monster again adds a strand, up to 5. Each strand takes away 8% of its armour (half on bosses) and bursts when it is snapped or its monster dies.",
     "Skills cost life instead of mana, but can never kill you by themselves. Kills of bound monsters give life back, and the less life you have, the harder you hit: up to 25% more at half life. At 15% life or less, skills are free.",
@@ -73,7 +74,7 @@
    ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.5121d7a/Cataclyst-0.1.0-test.5121d7a.zip",
- "size": 55391028,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.bb8302e/Cataclyst-0.1.0-test.bb8302e.zip",
+ "size": 55455855,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
