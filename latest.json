@@ -1,8 +1,15 @@
 {
- "version": "0.1.0-test.1317c85",
- "zip": "Cataclyst-0.1.0-test.1317c85.zip",
- "sha256": "91b136e0361c85be8ccb3ba221c7da8191edbc642cfa99f1349b47cfd850ffdc",
+ "version": "0.1.0-test.c4572a5",
+ "zip": "Cataclyst-0.1.0-test.c4572a5.zip",
+ "sha256": "0fb86a85275e03a6e0ba494341a0bb5c7abf4bd948492439d0ad69863ae9018d",
  "notes": [
+  {
+   "title": "New pictures for the Bloodbinder",
+   "lines": [
+    "Short Straw, Red Ledger and Papercut have their own pictures instead of those of plain items.",
+    "Each of the four Bloodbinder subclasses has an emblem on its card and in the Character panel."
+   ]
+  },
   {
    "title": "The Bloodbinder gets its own skill art",
    "lines": [
@@ -60,21 +67,9 @@
     "The suggested paths for The Water Comes In, Slow Poison, Walking Pyre and Judge and Jury have changed. Your own points stay where they are.",
     "Searing Core, a Paladin passive, now gives 1.5% more damage with Fire skills and 3% with Lightning skills for each point (was 3% Holy). The Watchman node of Holy Fire now gives 5% more damage with Fire skills (was 8% Holy)."
    ]
-  },
-  {
-   "title": "A home for every class in the Incarnation tree",
-   "lines": [
-    "Every class now starts in a part of the tree of its own: The Back Alley (Rogue), The Treeline (Ranger), The Training Yard (Knight), The Altar (Paladin), The Tower (Wizard), The Drowned Court (Invoker) and The Standing Stones (Shaman).",
-    "Your start gives you two bonuses of your class for free from level 10, and what lies around it suits the way your class fights.",
-    "About 1,000 new nodes: seven new regions, and new clusters in almost every older one. The whole tree has about 2,700 nodes now.",
-    "Seven new keystones, one near each start: Read Aloud, Keep Your Distance, One Good Chance, Lend Them Your Voice, Wounded Beast, The Kept Oath and The Answer.",
-    "Put It Out moved from The Kiln to The Fever, closer to the Wizard. You now deal 5% less to monsters that do not burn (was 12%).",
-    "The suggested paths are new for all classes.",
-    "**All your Incarnation points come back.** The starts have moved, so every character chooses again, at no cost."
-   ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.1317c85/Cataclyst-0.1.0-test.1317c85.zip",
- "size": 56165875,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.c4572a5/Cataclyst-0.1.0-test.c4572a5.zip",
+ "size": 56172557,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
