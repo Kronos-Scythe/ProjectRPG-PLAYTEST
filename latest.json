@@ -1,7 +1,7 @@
 {
- "version": "0.1.0-test.3d62cf4",
- "zip": "Cataclyst-0.1.0-test.3d62cf4.zip",
- "sha256": "0351723ed1a004a2932b4036a279cb2e0aa97229c97cc169cc648bbde2a05d8a",
+ "version": "0.1.0-test.5121d7a",
+ "zip": "Cataclyst-0.1.0-test.5121d7a.zip",
+ "sha256": "78489353fbd911ff5ec561ea805c1b4518b91ddf74a43edf2fc633343c270132",
  "notes": [
   {
    "title": "See more of the map",
@@ -9,6 +9,23 @@
     "The view is wider: about two and a quarter times as much ground fits on the screen.",
     "Monsters are as big on screen as before. Your hero, the land and everything lying on it are drawn smaller. Names, health bars, numbers and the rest of the interface keep their size.",
     "Monsters come into view from further out, all the way to the corners of the screen."
+   ]
+  },
+  {
+   "title": "A new class in testing: the Bloodbinder",
+   "lines": [
+    "You can now create a Bloodbinder. It is still in testing: it wears borrowed looks, and its numbers will change.",
+    "The Bloodbinder ties monsters together with threads of blood. A bound monster passes 25% of each hit it takes to every other bound monster, whoever in your party strikes it. Up to 8 can be bound at once.",
+    "Binding a bound monster again adds a strand, up to 5. Each strand takes away 8% of its armour (half on bosses) and bursts when it is snapped or its monster dies.",
+    "Skills cost life instead of mana, but can never kill you by themselves. Kills of bound monsters give life back, and the less life you have, the harder you hit: up to 25% more at half life. At 15% life or less, skills are free.",
+    "Pulse fills as bound monsters die or a bound boss is hit. When it is full, your next skill is free and strikes twice.",
+    "Two trees: Threads ties whole packs together, drags them into one pile and bursts them. Blades cuts with a great scythe, spikes and circling blades, and is the stronger one against bosses.",
+    "Four subclasses: the Puppeteer drags bound monsters along as weapons, the Single Knot puts 15 strands on one monster, the Half-Hearted lives on half its life for half the price, and the Weaver's threads cut what crosses them.",
+    "Its spells deal Physical damage: physical bonuses make them stronger, elemental ones do nothing for them. It uses wands and staves.",
+    "New item lines for it on rings, amulets, gloves and weapons: one more bound monster, stronger bursts, cheaper skills, more armour taken by each strand, and more Pulse.",
+    "Three new unique items that any class can use: Short Straw, Red Ledger and Papercut.",
+    "The loot filter knows the new class.",
+    "Two nodes in the Incarnation tree have new names, because skills of the new class are called the same: Last Drop is now Bottom of the Cup, and Snaps Shut is now Shuts Behind You. They do what they did."
    ]
   },
   {
@@ -54,20 +71,9 @@
     "Give It Away also makes your own auras 40% stronger, but they hold back 25% more mana.",
     "Triple Slash is a little stronger, and Blink Strike a little weaker."
    ]
-  },
-  {
-   "title": "More ways through the Incarnation tree",
-   "lines": [
-    "The eight new regions have sixteen new notables that act on their own: they can shock, chill, stun, set fire and pull monsters in.",
-    "Each new region has a keystone of its own.",
-    "New events: a monster that runs dry, and a pause that lets you rest. A monster close to you can also change how it fights.",
-    "Eight new suggested paths use them: The Long Hunt, Countdown, On the Tab, Put It Out, Light It, Put It Out, One Scent, Broken Ice and Five Candles. Light It, Put It Out is the Wizard's fire path: Meteor and Burning Fuse set the pack alight, and Fireball puts the fire out of it.",
-    "The Same Sky stays in the tree, but on no suggested path.",
-    "Every node you own stays yours and still joined."
-   ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.3d62cf4/Cataclyst-0.1.0-test.3d62cf4.zip",
- "size": 55352348,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.5121d7a/Cataclyst-0.1.0-test.5121d7a.zip",
+ "size": 55391028,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
