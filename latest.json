@@ -1,8 +1,14 @@
 {
- "version": "0.1.0-test.008ed39",
- "zip": "Cataclyst-0.1.0-test.008ed39.zip",
- "sha256": "6d96cddb91946d159a9de879b94fda5deda8d53a2347f64db66e5a38701d5824",
+ "version": "0.1.0-test.15821e4",
+ "zip": "Cataclyst-0.1.0-test.15821e4.zip",
+ "sha256": "afec556ccabe9189037dced21000a8461986b78d398ead8e3eda51a0ad9ed9db",
  "notes": [
+  {
+   "title": "A new look for the Ranger",
+   "lines": [
+    "The Ranger wears a long torn cape that swings as she walks and flares as she shoots, and carries a sturdier bow with pale horn tips. From behind you can see her braid."
+   ]
+  },
   {
    "title": "A balance pass after the playtests",
    "lines": [
@@ -52,19 +58,9 @@
     "Hawk's Margin ignores part of a monster's armour, The Second Sunrise part of its resistances, and Widow's Tolling lowers its defences.",
     "Your old copies keep their place in the new ranges."
    ]
-  },
-  {
-   "title": "A bigger Incarnation",
-   "lines": [
-    "The Incarnation tree is no longer drawn as a body. It is one round web with roads across it, easier to read from afar.",
-    "Almost 600 new nodes in eight new regions round the old ones: 120 new notables, 8 new keystones and 8 more sockets.",
-    "The new regions: Thunderhead (lightning and jumps), Long Frost (cold and Energy Shield), Den (you and your minions side by side), Workshop (traps, explosions, cooldowns), Quarry (rare monsters and bosses), Kiln (fire), Cellar (flasks, mana and rage) and Chapel (holy, auras, standing your ground).",
-    "Eight new suggested paths that use them.",
-    "Every node you own stays yours, and still joined. Only the places have moved."
-   ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.008ed39/Cataclyst-0.1.0-test.008ed39.zip",
- "size": 55264166,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.15821e4/Cataclyst-0.1.0-test.15821e4.zip",
+ "size": 55312744,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
