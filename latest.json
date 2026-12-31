@@ -1,8 +1,16 @@
 {
- "version": "0.1.0-test.bb8302e",
- "zip": "Cataclyst-0.1.0-test.bb8302e.zip",
- "sha256": "44cb3375a264d2f2e065e08db568f526b4986ce44cf3d54add9ed00f1d7f6727",
+ "version": "0.1.0-test.0edecdd",
+ "zip": "Cataclyst-0.1.0-test.0edecdd.zip",
+ "sha256": "a79f58dae72b6bc9fbb43f2406e0663967d2b4ee3d3c8e8ad8a5d4755c811030",
  "notes": [
+  {
+   "title": "Skill trees that branch",
+   "lines": [
+    "The skill trees of every class have more roads: 116 skills can now be reached from two or three skills instead of one. A point in any of them is enough.",
+    "Nothing you have learned changes. Every road that was there before is still there.",
+    "The roads look like old roots, and light up in the colour of the tree as you learn."
+   ]
+  },
   {
    "title": "See more of the map",
    "lines": [
@@ -61,20 +69,9 @@
    "lines": [
     "The Ranger wears a long torn cape that swings as she walks and flares as she shoots, and carries a sturdier bow with pale horn tips. From behind you can see her braid."
    ]
-  },
-  {
-   "title": "A balance pass after the playtests",
-   "lines": [
-    "Knights hit much harder on bosses at high level, especially with Ground Slam. A boss that took about 19 seconds to bring down at level 20 now takes about 12.",
-    "Fire elementals' skills deal more damage, and a fire Shaman takes about 30% less time to bring down a boss at level 20.",
-    "Warbrand's ring and the Hollow Regent's champion are weaker against bosses.",
-    "Reaper and Inquisitor clear packs faster.",
-    "Give It Away also makes your own auras 40% stronger, but they hold back 25% more mana.",
-    "Triple Slash is a little stronger, and Blink Strike a little weaker."
-   ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.bb8302e/Cataclyst-0.1.0-test.bb8302e.zip",
- "size": 55455855,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.0edecdd/Cataclyst-0.1.0-test.0edecdd.zip",
+ "size": 55457599,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
