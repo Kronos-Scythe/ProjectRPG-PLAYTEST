@@ -1,8 +1,16 @@
 {
- "version": "0.1.0-test.2d6b17a",
- "zip": "Cataclyst-0.1.0-test.2d6b17a.zip",
- "sha256": "f4e53f5c69962572038c78205e82ceebc5ddc5bec9dd4d065cbda9927daab482",
+ "version": "0.1.0-test.3d62cf4",
+ "zip": "Cataclyst-0.1.0-test.3d62cf4.zip",
+ "sha256": "0351723ed1a004a2932b4036a279cb2e0aa97229c97cc169cc648bbde2a05d8a",
  "notes": [
+  {
+   "title": "See more of the map",
+   "lines": [
+    "The view is wider: about two and a quarter times as much ground fits on the screen.",
+    "Monsters are as big on screen as before. Your hero, the land and everything lying on it are drawn smaller. Names, health bars, numbers and the rest of the interface keep their size.",
+    "Monsters come into view from further out, all the way to the corners of the screen."
+   ]
+  },
   {
    "title": "Fewer damage types: Physical, Elemental and Void",
    "lines": [
@@ -57,19 +65,9 @@
     "The Same Sky stays in the tree, but on no suggested path.",
     "Every node you own stays yours and still joined."
    ]
-  },
-  {
-   "title": "Health bars for every creature",
-   "lines": [
-    "Bosses near you get a big bar across the top of the screen, with their name and life. Two to four bosses share the row, split by slanted lines; with more, the nearest four show and the rest are counted.",
-    "A boss's bar shows a pale chip that drains after each hit, and a mark at half life where it gets angry.",
-    "Rare and unique monsters always show a wider bar in their rarity colour. Normal and magic monsters show a small one once hurt, and monsters called in by others a thin one.",
-    "In co-op, the other heroes have frames on the left with their name, level, life and mana. Your summons are listed under them.",
-    "Heroes, soldiers, horrors and Straw Men show a thin green bar over their heads once hurt."
-   ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.2d6b17a/Cataclyst-0.1.0-test.2d6b17a.zip",
- "size": 55351141,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.3d62cf4/Cataclyst-0.1.0-test.3d62cf4.zip",
+ "size": 55352348,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
