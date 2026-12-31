@@ -1,8 +1,20 @@
 {
- "version": "0.1.0-test.15821e4",
- "zip": "Cataclyst-0.1.0-test.15821e4.zip",
- "sha256": "afec556ccabe9189037dced21000a8461986b78d398ead8e3eda51a0ad9ed9db",
+ "version": "0.1.0-test.bec54d6",
+ "zip": "Cataclyst-0.1.0-test.bec54d6.zip",
+ "sha256": "e1c08c17b68768118083ab70ba1285f7488420a86e9a2733b6feea665862a35f",
  "notes": [
+  {
+   "title": "A home for every class in the Incarnation tree",
+   "lines": [
+    "Every class now starts in a part of the tree of its own: The Back Alley (Rogue), The Treeline (Ranger), The Training Yard (Knight), The Altar (Paladin), The Tower (Wizard), The Drowned Court (Invoker) and The Standing Stones (Shaman).",
+    "Your start gives you two bonuses of your class for free from level 10, and what lies around it suits the way your class fights.",
+    "About 1,000 new nodes: seven new regions, and new clusters in almost every older one. The whole tree has about 2,700 nodes now.",
+    "Seven new keystones, one near each start: Read Aloud, Keep Your Distance, One Good Chance, Lend Them Your Voice, Wounded Beast, The Kept Oath and The Answer.",
+    "Put It Out moved from The Kiln to The Fever, closer to the Wizard. You now deal 5% less to monsters that do not burn (was 12%).",
+    "The suggested paths are new for all classes.",
+    "**All your Incarnation points come back.** The starts have moved, so every character chooses again, at no cost."
+   ]
+  },
   {
    "title": "A new look for the Ranger",
    "lines": [
@@ -50,17 +62,9 @@
     "The Tier Orb has its own picture: a heart with violet crystal growing through it.",
     "The tear's monsters and The Mouth Behind walk now instead of gliding, and each one winds up and strikes in its own way."
    ]
-  },
-  {
-   "title": "Every unique, for any build",
-   "lines": [
-    "The last uniques that were made for one skill or one class have new rules. Every unique now changes how you play whatever you play, and each has a price.",
-    "Hawk's Margin ignores part of a monster's armour, The Second Sunrise part of its resistances, and Widow's Tolling lowers its defences.",
-    "Your old copies keep their place in the new ranges."
-   ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.15821e4/Cataclyst-0.1.0-test.15821e4.zip",
- "size": 55312744,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.bec54d6/Cataclyst-0.1.0-test.bec54d6.zip",
+ "size": 55350903,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
