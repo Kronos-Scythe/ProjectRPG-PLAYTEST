@@ -1,8 +1,17 @@
 {
- "version": "0.1.0-test.0edecdd",
- "zip": "Cataclyst-0.1.0-test.0edecdd.zip",
- "sha256": "a79f58dae72b6bc9fbb43f2406e0663967d2b4ee3d3c8e8ad8a5d4755c811030",
+ "version": "0.1.0-test.1317c85",
+ "zip": "Cataclyst-0.1.0-test.1317c85.zip",
+ "sha256": "91b136e0361c85be8ccb3ba221c7da8191edbc642cfa99f1349b47cfd850ffdc",
  "notes": [
+  {
+   "title": "The Bloodbinder gets its own skill art",
+   "lines": [
+    "All 14 Bloodbinder skills have their own effects instead of borrowed ones. Needle, step and thread skills are silk, spikes and blades are blood glass, and the great scythe strikes are liquid.",
+    "You can see who is bound: a thread lies round the feet of every bound monster, and knots tie them together.",
+    "Strung Up lifts monsters off the ground on threads. A Marionette hangs from a wooden cross for as long as you control it.",
+    "Every Bloodbinder skill and passive has its own pixel art icon."
+   ]
+  },
   {
    "title": "Skill trees that branch",
    "lines": [
@@ -63,15 +72,9 @@
     "The suggested paths are new for all classes.",
     "**All your Incarnation points come back.** The starts have moved, so every character chooses again, at no cost."
    ]
-  },
-  {
-   "title": "A new look for the Ranger",
-   "lines": [
-    "The Ranger wears a long torn cape that swings as she walks and flares as she shoots, and carries a sturdier bow with pale horn tips. From behind you can see her braid."
-   ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.0edecdd/Cataclyst-0.1.0-test.0edecdd.zip",
- "size": 55457599,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.1317c85/Cataclyst-0.1.0-test.1317c85.zip",
+ "size": 56165875,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
