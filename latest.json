@@ -1,8 +1,23 @@
 {
- "version": "0.1.0-test.bec54d6",
- "zip": "Cataclyst-0.1.0-test.bec54d6.zip",
- "sha256": "e1c08c17b68768118083ab70ba1285f7488420a86e9a2733b6feea665862a35f",
+ "version": "0.1.0-test.2d6b17a",
+ "zip": "Cataclyst-0.1.0-test.2d6b17a.zip",
+ "sha256": "f4e53f5c69962572038c78205e82ceebc5ddc5bec9dd4d065cbda9927daab482",
  "notes": [
+  {
+   "title": "Fewer damage types: Physical, Elemental and Void",
+   "lines": [
+    "There are five types of damage now: Physical, Fire, Cold, Lightning and Void.",
+    "Holy is gone. Smite, Holy Strike and Blinding Light deal Lightning damage, and Holy Fire deals Fire damage only. They look the same as before and do not shock by themselves.",
+    "What gave more Holy damage or critical chance now gives it to Lightning skills, so it also helps the lightning skills of other classes.",
+    "Poison is what the Void does over time, as bleeding is for Physical. The Rogue's poison skills deal Void damage, and bonuses to Void skills help them too. A node in a skill's web that adds poison now makes that skill a Void skill as well.",
+    "Poison Resistance is now Void Resistance, with the same numbers. It protects you from poison and from Void damage. Your items keep what they had.",
+    "Monsters' resistances follow: what resisted poison resists Void, and what was weak to Holy is weak to Lightning. Grave Menders are now weak to Fire and the Lantern Heron to Cold, instead of to Void.",
+    "In the Incarnation tree, poison and Void now help each other. Nodes in The Bile and The Back Alley give Void damage, area and duration, and nodes in The Shadow and The Drowned Court let your hits poison and make poison stronger. A poison Rogue and an Invoker of the Void have reasons to visit each other's side.",
+    "What was Holy in the tree is Lightning, and stands beside auras in The Voice and The Chapel: Bright Hymn gives stronger auras, Candles more damage while an aura or buff is on you. The first choice of the Temper of The Chapel gives critical chance with Lightning skills instead of damage; if you had chosen it, look at it again. The first choice of the Temper of The Altar now gives 4% Lightning damage and some life leech, instead of 5% damage.",
+    "The suggested paths for The Water Comes In, Slow Poison, Walking Pyre and Judge and Jury have changed. Your own points stay where they are.",
+    "Searing Core, a Paladin passive, now gives 1.5% more damage with Fire skills and 3% with Lightning skills for each point (was 3% Holy). The Watchman node of Holy Fire now gives 5% more damage with Fire skills (was 8% Holy)."
+   ]
+  },
   {
    "title": "A home for every class in the Incarnation tree",
    "lines": [
@@ -52,19 +67,9 @@
     "In co-op, the other heroes have frames on the left with their name, level, life and mana. Your summons are listed under them.",
     "Heroes, soldiers, horrors and Straw Men show a thin green bar over their heads once hurt."
    ]
-  },
-  {
-   "title": "Loads of monsters in the Hungering Tear",
-   "lines": [
-    "Nearly three times as many monsters climb out of a tear, often 50 or more at once. Each hits softer.",
-    "The hoard spills at 25, 100, 200 and 300 kills. Each monster pays less, so a finished tear pays about what it did.",
-    "The tear, everything that climbs out of it, The Mouth Behind and its uniques have their own looks: a rift that rips open, throws out its loot and is stitched shut, hands along its edge, and a boss whose blows you can see coming.",
-    "The Tier Orb has its own picture: a heart with violet crystal growing through it.",
-    "The tear's monsters and The Mouth Behind walk now instead of gliding, and each one winds up and strikes in its own way."
-   ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.bec54d6/Cataclyst-0.1.0-test.bec54d6.zip",
- "size": 55350903,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.2d6b17a/Cataclyst-0.1.0-test.2d6b17a.zip",
+ "size": 55351141,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
