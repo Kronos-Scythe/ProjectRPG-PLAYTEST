@@ -1,8 +1,19 @@
 {
- "version": "0.1.0-test.c4572a5",
- "zip": "Cataclyst-0.1.0-test.c4572a5.zip",
- "sha256": "0fb86a85275e03a6e0ba494341a0bb5c7abf4bd948492439d0ad69863ae9018d",
+ "version": "0.1.0-test.c4221ab",
+ "zip": "Cataclyst-0.1.0-test.c4221ab.zip",
+ "sha256": "aa6aea790ed07f6179833f6fe554aa67f72e47ba2fae4a9a9982013968bd7a87",
  "notes": [
+  {
+   "title": "The Bloodbinder comes home",
+   "lines": [
+    "The Bloodbinder has a start of their own in the Incarnation tree: the Sewing Room, close to physical damage, spells and critical hits. Bloodbinders get their Incarnation points back once. Nobody else loses any.",
+    "99 new nodes. Some throw threads by themselves: a dash, a critical hit or a bursting strand can bind monsters. Others answer a bursting strand, a skill paid with life, or a full Pulse.",
+    "Three new keystones: Passed Down (the strands of the dead go to the next monster), On Both Ends (blows on you strike everything you hold) and The Red Hour (a full Pulse bursts every strand, and none break).",
+    "Five suggested paths for the Bloodbinder.",
+    "Threads are much stronger against bosses. Each strand on a boss makes Blood Bind, Reel In, Strung Up and Bleed Dry hit it 25% harder, and Snap 10%, up to five strands. Blood Bind ties a boss twice.",
+    "Weak Seams also gives critical multiplier."
+   ]
+  },
   {
    "title": "New pictures for the Bloodbinder",
    "lines": [
@@ -52,24 +63,9 @@
     "The loot filter knows the new class.",
     "Two nodes in the Incarnation tree have new names, because skills of the new class are called the same: Last Drop is now Bottom of the Cup, and Snaps Shut is now Shuts Behind You. They do what they did."
    ]
-  },
-  {
-   "title": "Fewer damage types: Physical, Elemental and Void",
-   "lines": [
-    "There are five types of damage now: Physical, Fire, Cold, Lightning and Void.",
-    "Holy is gone. Smite, Holy Strike and Blinding Light deal Lightning damage, and Holy Fire deals Fire damage only. They look the same as before and do not shock by themselves.",
-    "What gave more Holy damage or critical chance now gives it to Lightning skills, so it also helps the lightning skills of other classes.",
-    "Poison is what the Void does over time, as bleeding is for Physical. The Rogue's poison skills deal Void damage, and bonuses to Void skills help them too. A node in a skill's web that adds poison now makes that skill a Void skill as well.",
-    "Poison Resistance is now Void Resistance, with the same numbers. It protects you from poison and from Void damage. Your items keep what they had.",
-    "Monsters' resistances follow: what resisted poison resists Void, and what was weak to Holy is weak to Lightning. Grave Menders are now weak to Fire and the Lantern Heron to Cold, instead of to Void.",
-    "In the Incarnation tree, poison and Void now help each other. Nodes in The Bile and The Back Alley give Void damage, area and duration, and nodes in The Shadow and The Drowned Court let your hits poison and make poison stronger. A poison Rogue and an Invoker of the Void have reasons to visit each other's side.",
-    "What was Holy in the tree is Lightning, and stands beside auras in The Voice and The Chapel: Bright Hymn gives stronger auras, Candles more damage while an aura or buff is on you. The first choice of the Temper of The Chapel gives critical chance with Lightning skills instead of damage; if you had chosen it, look at it again. The first choice of the Temper of The Altar now gives 4% Lightning damage and some life leech, instead of 5% damage.",
-    "The suggested paths for The Water Comes In, Slow Poison, Walking Pyre and Judge and Jury have changed. Your own points stay where they are.",
-    "Searing Core, a Paladin passive, now gives 1.5% more damage with Fire skills and 3% with Lightning skills for each point (was 3% Holy). The Watchman node of Holy Fire now gives 5% more damage with Fire skills (was 8% Holy)."
-   ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.c4572a5/Cataclyst-0.1.0-test.c4572a5.zip",
- "size": 56172557,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.c4221ab/Cataclyst-0.1.0-test.c4221ab.zip",
+ "size": 56180079,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
