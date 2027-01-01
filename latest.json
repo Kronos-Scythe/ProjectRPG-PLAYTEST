@@ -1,7 +1,7 @@
 {
- "version": "0.1.0-test.c4221ab",
- "zip": "Cataclyst-0.1.0-test.c4221ab.zip",
- "sha256": "aa6aea790ed07f6179833f6fe554aa67f72e47ba2fae4a9a9982013968bd7a87",
+ "version": "0.1.0-test.caeef8cf",
+ "zip": "Cataclyst-0.1.0-test.caeef8cf.zip",
+ "sha256": "c01d56942940027913c4f1cb6ec5434c46315e7f7c3c25bcb3e4ca3b2f30a108",
  "notes": [
   {
    "title": "The Bloodbinder comes home",
@@ -65,7 +65,7 @@
    ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.c4221ab/Cataclyst-0.1.0-test.c4221ab.zip",
- "size": 56180079,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.caeef8cf/Cataclyst-0.1.0-test.caeef8cf.zip",
+ "size": 56184675,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
