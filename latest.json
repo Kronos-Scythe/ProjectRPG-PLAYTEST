@@ -1,8 +1,22 @@
 {
- "version": "0.1.0-test.baf3277",
- "zip": "Cataclyst-0.1.0-test.baf3277.zip",
- "sha256": "911f6c8b3ae3433847da91a8347920f082e20d387edd75d191eeefee0036caac",
+ "version": "0.1.0-test.18fcdbb",
+ "zip": "Cataclyst-0.1.0-test.18fcdbb.zip",
+ "sha256": "4969eb672f3829479e420338ebaf7cc6e657246c6b0c5a1c21b8f56db148c5ac",
  "notes": [
+  {
+   "title": "Every class clears maps at a similar speed",
+   "lines": [
+    "We had every class clear the same maps and lifted the slow ones.",
+    "Bloodbinder: bound monsters pass on 60% of a hit (was 25%), strands burst much harder and wider, and every strand on a magic or rare monster makes all you do hit it 60% harder, up to five. Nearly all skills hit harder, Blood Scythe, Blood Spikes, Reap and Open Wrist reach further, Blood Bind ties seven more monsters instead of five, and you walk faster. Single Knot gives 1% damage a strand instead of 3%, so its damage to bosses stays where it was.",
+    "Knight: Ground Slam, Whirlwind and Leap Slam hit harder.",
+    "Paladin: Holy Strike, Holy Charge, Holy Fire and Blinding Light hit harder, and Blinding Light is ready sooner.",
+    "Wizard: Fireball and Meteor hit harder. Meteor is wider, lands sooner and is ready sooner.",
+    "Rogue: Sweeping Slash, Blade Vortex and Blade Nova hit harder.",
+    "Invoker: Void Grasp and Void Pit hit harder, and Void Wave is ready sooner.",
+    "Shaman: Gore, the boar's claws, hits harder.",
+    "Fixed: an Ash Mole that was stunned while underground stayed there, out of reach."
+   ]
+  },
   {
    "title": "Smaller skill trees for six more classes",
    "lines": [
@@ -49,17 +63,9 @@
     "Strung Up lifts monsters off the ground on threads. A Marionette hangs from a wooden cross for as long as you control it.",
     "Every Bloodbinder skill and passive has its own pixel art icon."
    ]
-  },
-  {
-   "title": "Skill trees that branch",
-   "lines": [
-    "The skill trees of every class have more roads: 116 skills can now be reached from two or three skills instead of one. A point in any of them is enough.",
-    "Nothing you have learned changes. Every road that was there before is still there.",
-    "The roads look like old roots, and light up in the colour of the tree as you learn."
-   ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.baf3277/Cataclyst-0.1.0-test.baf3277.zip",
- "size": 56224609,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.18fcdbb/Cataclyst-0.1.0-test.18fcdbb.zip",
+ "size": 56224684,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
