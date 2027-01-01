@@ -1,8 +1,18 @@
 {
- "version": "0.1.0-test.5236c4e",
- "zip": "Cataclyst-0.1.0-test.5236c4e.zip",
- "sha256": "cbd4b41b76e618c8a74fcdcc4f6ec88e67165ce3575225a8951d5159501b8dc4",
+ "version": "0.1.0-test.baf3277",
+ "zip": "Cataclyst-0.1.0-test.baf3277.zip",
+ "sha256": "911f6c8b3ae3433847da91a8347920f082e20d387edd75d191eeefee0036caac",
  "notes": [
+  {
+   "title": "Smaller skill trees for six more classes",
+   "lines": [
+    "Rogue, Ranger, Knight, Paladin, Wizard and Invoker now have nine nodes in each skill tree, like the Bloodbinder. Rows open at levels 1, 4 and 10. Points in what left come back.",
+    "Hunter's Mark moved to the Ranger's Snarewright tree.",
+    "Ice Armor and Bodyguards left the trees, and so did many passives. What the passives gave is in the Incarnation tree.",
+    "Seven new big Incarnation nodes, close to where each class begins: kills that explode for melee, arrows, traps and fire, a longer reach, life from melee hits, and sharper summons.",
+    "The Shaman's trees stay as they are."
+   ]
+  },
   {
    "title": "Simpler skill trees, a bigger Incarnation",
    "lines": [
@@ -47,17 +57,9 @@
     "Nothing you have learned changes. Every road that was there before is still there.",
     "The roads look like old roots, and light up in the colour of the tree as you learn."
    ]
-  },
-  {
-   "title": "See more of the map",
-   "lines": [
-    "The view is wider: about two and a quarter times as much ground fits on the screen.",
-    "Monsters are as big on screen as before. Your hero, the land and everything lying on it are drawn smaller. Names, health bars, numbers and the rest of the interface keep their size.",
-    "Monsters come into view from further out, all the way to the corners of the screen."
-   ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.5236c4e/Cataclyst-0.1.0-test.5236c4e.zip",
- "size": 56227851,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.baf3277/Cataclyst-0.1.0-test.baf3277.zip",
+ "size": 56224609,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
