@@ -1,8 +1,21 @@
 {
- "version": "0.1.0-test.18fcdbb",
- "zip": "Cataclyst-0.1.0-test.18fcdbb.zip",
- "sha256": "4969eb672f3829479e420338ebaf7cc6e657246c6b0c5a1c21b8f56db148c5ac",
+ "version": "0.1.0-test.5ebff94",
+ "zip": "Cataclyst-0.1.0-test.5ebff94.zip",
+ "sha256": "685d5c559b30d1b88fcef364e2d57f2d7cc97cffc2fd1b29682a8a6d0c474de2",
  "notes": [
+  {
+   "title": "Clear speed, second round",
+   "lines": [
+    "The usual build of every class now clears the same maps within about 10 seconds of each other (it was 25). Most of the slower second builds caught up too.",
+    "Wizard: Fireball hits harder, flies faster and bursts wider. Meteor hits harder, lands sooner and is ready sooner. Ice Lance hits harder. You walk a little faster.",
+    "Knight: Ground Slam is quicker and reaches further, Leap Slam is ready after 5 seconds instead of 8, Whirlwind and Triple Slash hit harder and wider. You walk faster.",
+    "Paladin: Holy Strike hits harder and reaches further, Holy Fire burns much hotter and wider, Holy Charge and Blinding Light hit harder, Judgement makes monsters take 22% more damage instead of 18%. You walk faster.",
+    "Bloodbinder: bound monsters pass on 80% of a hit instead of 60%, strands burst harder, and each strand on a magic or rare monster makes you hit it 90% harder instead of 60%. Blood Scythe and Open Wrist reach further, Reap, Blood Spikes and Open Wrist are ready sooner. You walk a little faster.",
+    "Invoker: Void Grasp and Void Pit hit harder, and they and Void Wave are wider.",
+    "Ranger: Splinter Arrow hits harder.",
+    "Many of these also hit bosses harder."
+   ]
+  },
   {
    "title": "Every class clears maps at a similar speed",
    "lines": [
@@ -54,18 +67,9 @@
     "Short Straw, Red Ledger and Papercut have their own pictures instead of those of plain items.",
     "Each of the four Bloodbinder subclasses has an emblem on its card and in the Character panel."
    ]
-  },
-  {
-   "title": "The Bloodbinder gets its own skill art",
-   "lines": [
-    "All 14 Bloodbinder skills have their own effects instead of borrowed ones. Needle, step and thread skills are silk, spikes and blades are blood glass, and the great scythe strikes are liquid.",
-    "You can see who is bound: a thread lies round the feet of every bound monster, and knots tie them together.",
-    "Strung Up lifts monsters off the ground on threads. A Marionette hangs from a wooden cross for as long as you control it.",
-    "Every Bloodbinder skill and passive has its own pixel art icon."
-   ]
   }
  ],
- "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.18fcdbb/Cataclyst-0.1.0-test.18fcdbb.zip",
- "size": 56224684,
+ "url": "https://github.com/Kronos-Scythe/ProjectRPG-PLAYTEST/releases/download/v0.1.0-test.5ebff94/Cataclyst-0.1.0-test.5ebff94.zip",
+ "size": 56224732,
  "launcher": "1fdbd9dc633ced5dd8dfd9f4bc1b62ba8732e563"
 }
